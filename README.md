@@ -8,7 +8,9 @@
 
 **` Human-Centered AI, HCI, Immersive Technologies, and Assistive Systems `**
 
-Hi, I'm Iman, a PhD student in Computer Science at the University of Iowa.
+<h2>Hi, I'm Iman Noferesti</h2>
+
+PhD student in Computer Science at the University of Iowa.
  
 I build and study interactive and intelligent systems informed by an understanding of human behavior. My background in psychology and computer science allows me to approach technical problems from both computational and behavioral perspectives.
 
@@ -27,6 +29,11 @@ Research Interests
 * Assistive Robotics
 
 * Human Perception and Decision-Making
+
+
+<h2>More About Me</h2>
+
+Explore my research, projects, publications, and academic background at **www.imannoferesti.com**.
 
 ---
 ### 🧰 Languages and Tools
