@@ -8,7 +8,7 @@
 
 **` Human-Centered AI, HCI, Immersive Technologies, and Assistive Systems `**
 
-<h2>Hi, I'm Iman Noferesti</h2>
+<h2>Hi, I'm Iman</h2>
 
 PhD student in Computer Science at the University of Iowa.
  
