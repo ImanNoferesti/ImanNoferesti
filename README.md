@@ -6,13 +6,27 @@
   </picture>
 </h1>
 
-**` Aspiring Digital Polymath (Researcher / Developer / Creator) `**
+**` Human-Centered AI, HCI, Immersive Technologies, and Assistive Systems `**
 
-Hi, I'm Iman, a PhD student in Computer Science at the University of Iowa, working at the intersection of human-centered AI, intelligent assistive systems, and human-computer interaction.
+Hi, I'm Iman, a PhD student in Computer Science at the University of Iowa.
  
-My research focuses on computationally modeling human behavior and designing adaptive systems that can provide personalized assistance based on an individual's abilities, decisions, and ongoing interaction. I am particularly interested in reinforcement learning, adaptive feedback, perception-action decision making, and interactive technologies such as virtual reality.
- 
-Broadly, I am interested in developing AI systems that understand human behavior, adapt to individual needs, and provide effective assistance in healthcare, rehabilitation, and other real-world settings.
+I build and study interactive and intelligent systems informed by an understanding of human behavior. My background in psychology and computer science allows me to approach technical problems from both computational and behavioral perspectives.
+
+My research interests include human-centered AI, adaptive and personalized systems, human-computer interaction, immersive technologies, and assistive robotics. I am particularly interested in designing systems that respond to individual needs while respecting human autonomy.
+
+Research Interests
+
+* Human-Centered Artificial Intelligence
+
+* Human-Computer Interaction
+
+* Adaptive and Personalized Systems
+
+* Virtual and Mixed Reality
+
+* Assistive Robotics
+
+* Human Perception and Decision-Making
 
 ---
 ### 🧰 Languages and Tools
@@ -70,9 +84,7 @@ Broadly, I am interested in developing AI systems that understand human behavior
 
 <!-- ![GitHub Streak](https://streak-stats.demolab.com?user=ForrestKnight&theme=gruvbox&border_radius=4.5) -->
 
-#
 
-This account is currently under construction. Stay tuned for more projects and updates soon!
 
 <!--
 **Iman24474/Iman24474** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
